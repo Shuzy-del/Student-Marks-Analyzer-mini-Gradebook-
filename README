@@ -1,0 +1,46 @@
+JAVASCRIPT
+
+# Student Marks Analyzer (Mini Gradebook)
+
+ 📘 Project Description
+
+This project is a **JavaScript Mini Gradebook** that analyzes student marks, calculates averages, assigns grades, determines pass/fail status, and prints a clean class report with a summary.
+
+The assignment is designed to practice **core JavaScript concepts** such as:
+
+* Arrays
+* Objects
+* `for` loops
+* `if / else` statements
+
+> ⚠️ **Rule followed:** No use of `map`, `filter`, or `reduce`. Only `for` loops are used.
+
+
+2. **Grade Assignment**
+
+   | Average Score | Grade |
+   | ------------- | ----- |
+   | ≥ 80          | A     |
+   | ≥ 70          | B     |
+   | ≥ 60          | C     |
+   | ≥ 50          | D     |
+   | < 50          | E     
+
+## 🎯 Learning Objectives
+
+* Understand nested loops
+* Work with arrays of objects
+* Apply conditional logic
+* Build derived data structures
+* Follow assignment constraints strictly
+
+
+
+
+
+
+
+
+
+
+
